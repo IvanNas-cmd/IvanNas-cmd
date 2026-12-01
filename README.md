@@ -29,4 +29,4 @@ I build and ship Telegram bots, AI agents, API integrations, and full-stack web 
 ### Contact
 
 - **Telegram:** [@babushkn228](https://t.me/babushkn228)
-- **Portfolio & Rates (RU):** [Google Doc](https://docs.google.com/document/d/1eHA9zindulbr9BP4hiZUrDnPpOpbJI1HFKlIngSDsXo/edit?usp=drivesdk)
+- **Portfolio (RU):** [Google Doc](https://docs.google.com/document/d/1eHA9zindulbr9BP4hiZUrDnPpOpbJI1HFKlIngSDsXo/edit?usp=drivesdk)
